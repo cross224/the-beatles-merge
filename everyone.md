@@ -1,1 +1,1 @@
-Yeah! Everyone had a hard year, oh yeah
+Everybody had a hard year
