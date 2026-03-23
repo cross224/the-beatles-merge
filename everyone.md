@@ -1,1 +1,1 @@
-Everyone had a hard year
+Everybody had a hard year
